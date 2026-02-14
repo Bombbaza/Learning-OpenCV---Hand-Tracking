@@ -1,0 +1,9 @@
+# Python virtual environment
+.venv/
+venv/
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+# macOS system files
+.DS_Store
+# VSCode settings
+.vscode/
